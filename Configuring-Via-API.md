@@ -9,7 +9,7 @@ Any keys not set up in ENV will be save to json data file.
 
     "configuration":{
 
-    	"webHookUrl": "http://localhost:9191/customer/converse/v1/channels/facebook/conversation",
+    	"webHookUrl": "http://localhost/mydev/webhook",
 
         "pageScopeId": "5436671887007625",
 
