@@ -1,6 +1,6 @@
 You can also update configuration of the emulator using rest API
 
-update configuration
+**Update configuration**
 Any keys not set up in ENV will be save to json data file.
 
 [PUT] http://localhost:3000/v2.6/configuration
@@ -21,5 +21,12 @@ Any keys not set up in ENV will be save to json data file.
 
 }`
 
-Display active configuration
+**Display active configuration**
 [GET] http://localhost:3000/v2.6/configuration
+
+
+**Updateimage list for image send function**
+
+[POST] http://localhost:3000/v2.6/me/messenger_profile?access_token=ANY
+
+{"images":["Image1 url","Image 2 url",.....]}
