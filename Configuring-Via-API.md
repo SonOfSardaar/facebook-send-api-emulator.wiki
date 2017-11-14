@@ -5,7 +5,8 @@ Any keys not set up in ENV will be save to json data file.
 
 [PUT] http://localhost:3000/v2.6/configuration
 
-`{`
+`
+{
 
     "configuration":{
 
@@ -19,7 +20,8 @@ Any keys not set up in ENV will be save to json data file.
 
     }
 
-`}`
+}
+`
 
 Display active configuration
 [GET] http://localhost:3000/v2.6/configuration
