@@ -10,6 +10,8 @@ you need following information in hand before you can use this emulator
 Once you have all these items, add these to your system variables with same names as above.
 
 in command prompt navigate to your folder where you have cloned this repo, run the following commands
+>`>npm install webpack -g`    [install webpack CLI]
+
 >`>npm install`    [this should install all the packages required to compile and run]
 
 >`>webpack`    [this is to build the html ui of the emulator]
