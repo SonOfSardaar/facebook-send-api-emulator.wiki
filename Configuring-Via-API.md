@@ -7,17 +7,17 @@ Any keys not set up in ENV will be save to json data file.
 
 `{`
 
-    `"configuration":{`
+    "configuration":{
 
-    	`"webHookUrl": "http://localhost/mydev/webhook",`
+    	"webHookUrl": "http://localhost/mydev/webhook",
 
-        `"pageScopeId": "5436671887007625",`
+        "pageScopeId": "5436671887007625",
 
-        `"appSecret": "ec593732a9ae9748451e9527c4d1a9e3",`
+        "appSecret": "ec593732a9ae9748451e9527c4d1a9e3",
 
-        `"pageAccessToken": "TTTTTTT"`
+        "pageAccessToken": "TTTTTTT"
 
-    `}`
+    }
 
 `}`
 
