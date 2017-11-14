@@ -1,4 +1,4 @@
-You can also update configuration of the emulator using rest API
+You can also update configuration of the emulator using rest API (This currently has an issue. you have to restart the express server after changes)
 
 **Update configuration**
 Any keys not set up in ENV will be save to json data file.
