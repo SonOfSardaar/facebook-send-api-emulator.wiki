@@ -21,5 +21,8 @@ In command prompt navigate to your folder where you have cloned this repository 
 
 Now you can browse your emulated messenger on http://localhost:3000 and the emulated Send API end point is listening on http://localhost:3000/v2.6
 
-You should now be able to send hi and it will respond back. 
+By default the emulated API sends callback data to an in-built demo webhook so that we can see it in action.
+
+You should now be able see it working by sending "Hi" in the messenger window. Then try sending "Infinity Stones" to see more action.
+
 Last thing you need to do is tell your application (the one you are working on) to point to http://localhost:3000/v2.6 instead of https://graph.facebook.com/v2.6
