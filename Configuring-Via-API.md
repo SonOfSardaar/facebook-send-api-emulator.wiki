@@ -1,32 +1,28 @@
-You can also update configuration of the emulator using rest API (This currently has an issue. you have to restart the express server after changes)
+You can also update configuration of the emulator using rest API (currently it has an issue as you have to restart the express server after changes)
 
 **Update configuration**
 Any keys not set up in ENV will be save to json data file.
 
 [PUT] http://localhost:3000/v2.6/configuration
 
-`{
-
-    "configuration":{
-
-    	"webHookUrl": "http://localhost/mydev/webhook",
-
-        "pageScopeId": "5436671887007625",
-
-        "appSecret": "ec593732a9ae9748451e9527c4d1a9e3",
-
-        "pageAccessToken": "TTTTTTT"
-
+    {
+       "configuration":{
+           "webHookUrl": "http://localhost/mydev/webhook",
+           "pageScopeId": "5436671887007625",
+           "appSecret": "ec593732a9ae9748451e9527c4d1a9e3",
+           "pageAccessToken": "TTTTTTT"
+         }
     }
 
-}`
-
 **Display active configuration**
+
 [GET] http://localhost:3000/v2.6/configuration
 
 
-**Updateimage list for image send function**
+**Update image list for image send function**
 
 [POST] http://localhost:3000/v2.6/me/messenger_profile?access_token=ANY
 
-{"images":["Image1 url","Image 2 url",.....]}
+    {
+      "images":["Image1 url","Image 2 url",.....]
+    }
