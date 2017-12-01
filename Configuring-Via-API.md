@@ -26,3 +26,5 @@ Any keys not set up in ENV will be save to json data file.
     {
       "images":["Image1 url","Image 2 url",.....]
     }
+
+Other Send API specific things can be configured as specified by instructions [here]https://developers.facebook.com/docs/messenger-platform/reference/messenger-profile-api)
