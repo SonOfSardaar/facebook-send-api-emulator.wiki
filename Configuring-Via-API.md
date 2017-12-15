@@ -8,9 +8,9 @@ Any keys not set up in ENV will be save to json data file.
     {
        "configuration":{
            "webHookUrl": "http://localhost/mydev/webhook",
-           "pageScopeId": "5436671887007625",
-           "appSecret": "ec593732a9ae9748451e9527c4d1a9e3",
-           "pageAccessToken": "TTTTTTT"
+           "pageScopeId": "YOUR_PAGE_SCOPE_ID",
+           "appSecret": "YOUR_APP_SECRET",
+           "pageAccessToken": "YOUR_PAGE_ACCESS_TOKEN"
          }
     }
 
