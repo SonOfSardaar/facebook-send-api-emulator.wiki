@@ -19,7 +19,7 @@ In command prompt navigate to your folder where you have cloned this repository 
 
 >`>npm start`  [this will start your send api emulator]
 
-Now you can browse your emulated messenger on http://localhost:3000 and the emulated Send API end point is listening on http://localhost:3000/v2.6
+Now you can browse your emulated messenger on http://localhost:3000 and the emulated Send API end point is listening on http://localhost:3000/v2.11
 
 By default the emulated API sends callback data to an in-built demo webhook so that we can see it in action.
 
