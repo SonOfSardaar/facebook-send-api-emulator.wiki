@@ -15,7 +15,7 @@ In command prompt navigate to your folder where you have cloned this repository 
 
 >`>npm install`    [this should install all the packages required to compile and run]
 
->`>webpack`    [this is to build the html ui of the emulator]
+>`>npm run build`    [this is to build the html ui of the emulator]
 
 >`>npm start`  [this will start your send api emulator]
 
