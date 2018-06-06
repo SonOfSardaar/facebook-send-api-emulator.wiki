@@ -25,4 +25,4 @@ By default the emulated API sends callback data to an in-built demo webhook so t
 
 You should now be able see it working by sending "Hi" in the messenger window. Then try sending "Infinity Stones" to see more action.
 
-Last thing you need to do is tell your application (the one you are working on) to point to http://localhost:3000/v2.6 instead of https://graph.facebook.com/v2.6
+Last thing you need to do is tell your application (the one you are working on) to point to http://localhost:3000/v2.11 instead of https://graph.facebook.com/v2.11
