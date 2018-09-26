@@ -9,7 +9,7 @@ All you need is following information in hand and NodeJs installed on your syste
 
 Once you have all these items, 
 
-**EITHER: **add these to your system variables with same names as above.
+**EITHER:** add these to your system variables with same names as above.
 
 **OR:** run it with parameters as follows
 
