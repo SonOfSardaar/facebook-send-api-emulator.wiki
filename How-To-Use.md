@@ -7,7 +7,10 @@ All you need is following information in hand and NodeJs installed on your syste
 * _**SendApi.AppSecret**_   : App secret of your facebook page/app 
 * **_SendApi.Port_**        : Port on which this Send API emulator will start (default 3000)
 
-Once you have all these items, add these to your system variables with same names as above.
+Once you have all these items, 
+**EITHER: **add these to your system variables with same names as above.
+**OR:** run it with parameters as follows
+npm start  --pageAccessToken=NA --port=3000 --pageScopeId=NA --webHookUrl=<url_to_your_webhook> --appSecret=<your_secret>
 
 In command prompt navigate to your folder where you have cloned this repository and run the following commands
 
